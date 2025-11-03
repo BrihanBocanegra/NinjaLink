@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Ninja <strong>Link</strong></h1>
+    <div class="mt-5">
+        <div class="row">
+            <div class="col-md-10">
+                <input class="form-control" type="url" id="url" value="" />
+            </div>
+            <div>
+                <button type="button" class="btn btn-outline-success">Cut Link</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script>
+    function CleanInput() {
+        $('#ResponseText').html("");
+    }
+
+     function GetURL() {
+            var model = {
+                UrlToRedirect: $('#UrlToRedirect').val().trim()
+            };
+            console.log(model)
+            $.ajax({
+                url: "/Home/AssingSubDomainUrl",
+                method: "POST",
+                data: JSON.stringify(model),
+                dataType: "JSON",
+                contentType: 'application/json',
+                async: true,
+                success: function (response) {
+                    if (response.content == "1") {
+                        $('#ResponseText').html(response.message);
+                    }
+                },
+                beforeSend: function () {
+                    $("body").fadeIn(function () {
+                        $(".modaldisplay").show();
+                    });
+                },
+                complete: function () {
+                    $(".modaldisplay").hide();
+                },
+                error: function (xhr) {
+                    console.log(xhr);
+                    console.log(xhr.status + ": " + xhr.responseText);
+
+                }
+            });
+        }
+    </script>
+}

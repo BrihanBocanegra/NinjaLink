@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28922.388
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ninjaLink", "ninjaLink\ninjaLink.csproj", "{20C5C8D5-DF80-47BF-8B64-60F779C6E9CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ninjaLink_backEnd", "ninjaLink_backEnd\ninjaLink_backEnd.csproj", "{6FB33C0F-C3F7-4A85-96A1-8643B7F00237}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20C5C8D5-DF80-47BF-8B64-60F779C6E9CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20C5C8D5-DF80-47BF-8B64-60F779C6E9CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20C5C8D5-DF80-47BF-8B64-60F779C6E9CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20C5C8D5-DF80-47BF-8B64-60F779C6E9CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FB33C0F-C3F7-4A85-96A1-8643B7F00237}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FB33C0F-C3F7-4A85-96A1-8643B7F00237}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FB33C0F-C3F7-4A85-96A1-8643B7F00237}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FB33C0F-C3F7-4A85-96A1-8643B7F00237}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A5BC2E06-1087-44B1-BEB2-236EB96C48E5}
+	EndGlobalSection
+EndGlobal
